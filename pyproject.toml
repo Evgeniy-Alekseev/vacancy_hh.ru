@@ -1,7 +1,7 @@
 [project]
 name = "vacancy-hh-ru"
 version = "0.1.0"
-description = "get vacancy with hh.ru"
+description = ""
 authors = [
     {name = "Evgeniy Alekseev",email = "e7777777a@gmail.com"}
 ]
